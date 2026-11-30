@@ -13,8 +13,8 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6" />,
       title: "Email",
-      details: "sudhanshumall4@zohomail.in",
-      link: "mailto:sudhanshumall4@zohomail.in",
+      details: "sudhanshumall4@gmail.in",
+      link: "mailto:sudhanshumall4@gmail.in",
     },
     {
       icon: <Phone className="w-6 h-6" />,
