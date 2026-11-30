@@ -5,6 +5,25 @@ import { Github, ExternalLink, Code, Database, Layout } from "lucide-react";
 const Projects = () => {
   const projects = [
     {
+      title: "URL Shortener",
+      description: "A full-stack URL shortening application with unique short link generation, real-time click tracking, URL analytics, clipboard integration, and responsive UI. Deployed using Vercel and Render.",
+      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop",
+      tags: [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Nano ID",
+        "Axios",
+        "Tailwind CSS",
+        "Vercel",
+        "Render"
+      ],
+      github: "https://github.com/sudhanshumall4/urlshortener",
+      demo: "https://urlshortener-client-two.vercel.app",
+      type: "Full Stack"
+    },
+{
       title: "Intelligent Finance Manager",
       description: "A MERN stack finance manager with JWT authentication, automated EMI alerts, and dashboards for financial insights.",
       image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop&crop=center",
@@ -57,7 +76,7 @@ const Projects = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
           {projects.map((project, index) => (
             <Card 
               key={project.title}
